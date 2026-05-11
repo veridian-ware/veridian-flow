@@ -1,0 +1,26 @@
+# Gradle
+.gradle/
+build/
+/build
+
+# IDE - IntelliJ / Android Studio
+.idea/
+*.iml
+.kotlin/
+
+# Local config (NUNCA versionar - tiene paths de SDK locales)
+local.properties
+
+# Captures
+/captures
+.externalNativeBuild
+.cxx
+
+# Keystore (NUNCA versionar credenciales de firma)
+*.jks
+*.keystore
+keystore.properties
+
+# OS
+.DS_Store
+Thumbs.db

@@ -24,3 +24,7 @@ keystore.properties
 # OS
 .DS_Store
 Thumbs.db
+
+# Claude Code (local-only, no compartido)
+.claude/settings.local.json
+.claude/CLAUDE.local.md
